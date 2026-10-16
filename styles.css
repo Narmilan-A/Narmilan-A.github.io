@@ -311,3 +311,13 @@ body.portfolio-layout .pub-tools{border:0!important;box-shadow:none!important}
   background:transparent!important;
   border-right:1px solid rgba(255,255,255,.10);
 }
+
+/* Media and news */
+.media-list{display:grid;gap:22px}
+.media-card{display:grid;grid-template-columns:150px 1fr;gap:24px;padding:26px;border:1px solid rgba(141,184,193,.24);border-radius:18px;background:rgba(255,255,255,.04)}
+.media-date{align-self:start;padding:16px;border-radius:14px;background:#0d4653;color:#fff;text-align:center;font-weight:800}
+.media-date span{display:block;margin-top:5px;font-size:.76rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#b7d8de}
+.media-card h2{margin:0 0 10px;font-size:1.35rem;line-height:1.35}
+.media-card p{margin:0 0 14px}
+.media-source{font-size:.78rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#8db8c1}
+@media(max-width:620px){.media-card{grid-template-columns:1fr}.media-date{text-align:left}}

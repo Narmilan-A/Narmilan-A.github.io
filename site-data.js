@@ -1,18 +1,32 @@
 window.SITE_DATA = {
   "metrics": {
-    "journal_papers": "32",
-    "citations": "936",
-    "h_index": "14",
+    "journal_papers": "34",
+    "citations": "994",
+    "h_index": "15",
     "i10_index": "22",
-    "q1": "14",
+    "q1": "16",
     "non_q1": "18",
     "book_chapters": "2",
     "full_proceedings": "15",
     "extended_abstracts": "1",
     "abstracts": "4",
-    "last_updated": "18 July 2026"
+    "last_updated": "16 October 2026"
   },
   "q1": [
+    [
+      "2026",
+      "A multi-sensor and multi-temporal GeoAI framework for resolving ecological scale mismatch in Antarctica",
+      "Amarasingam, N., Newman, C., Waterman, M. J., Koerich, G., Blackman, E., Doshi, A., Gillman, L., Walshaw, C. V., Nielsen, E. B., Pletzer, T., Barthélemy, J., Robinson, S. A., & Bollard, B.",
+      "ISPRS Journal of Photogrammetry and Remote Sensing, 242, 831–859.",
+      "https://doi.org/10.1016/j.isprsjprs.2026.09.016"
+    ],
+    [
+      "2026",
+      "GeoAI for polar vegetation mapping and hydrological interactions: A systematic review",
+      "Amarasingam, N., Vomero, M., Platel, A., Newman, C., Robinson, S. A., & Bollard, B.",
+      "Science of the Total Environment, 1042, 181891.",
+      "https://doi.org/10.1016/j.scitotenv.2026.181891"
+    ],
     [
       "2026",
       "Determining the influence of water availability for photosynthetic life in Antarctica: A systematic review",
