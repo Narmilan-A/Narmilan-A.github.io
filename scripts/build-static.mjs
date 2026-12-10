@@ -98,4 +98,12 @@ for (const filename of fs.readdirSync(root).filter(f => f.endsWith('.html'))) {
   html = html.replace(/src="site-data\.js(?:\?[^"]*)?"/, 'src="site-data.js?v=20261211-scholar"');
   fs.writeFileSync(target, html);
 }
-console.log('Refreshed static navigation, metadata, metrics and publication HTML.');
+// A text sitemap provides the same canonical page list in Google's simplest
+// supported format. Derive it from the XML so the two cannot drift apart.
+const sitemapXml = fs.readFileSync(path.join(root, 'sitemap.xml'), 'utf8');
+const sitemapUrls = [...sitemapXml.matchAll(/<loc>([^<]+)<\/loc>/g)].map(match => match[1]);
+if (!sitemapUrls.length || sitemapUrls.some(url => !url.startsWith(base))) {
+  throw new Error('Sitemap must contain canonical URLs on this site.');
+}
+fs.writeFileSync(path.join(root, 'sitemap.txt'), sitemapUrls.join('\n') + '\n');
+console.log('Refreshed static navigation, metadata, metrics, publication HTML and text sitemap.');
