@@ -45,7 +45,7 @@ body.portfolio-layout .site-header{display:none}
 .sidebar-profiles{border-top:1px solid rgba(255,255,255,.13);padding-top:20px}.sidebar-profiles h3{font-size:.72rem;color:var(--lime);text-transform:uppercase;letter-spacing:.06em;margin:0 0 12px}.sidebar-profiles a{display:flex;gap:11px;align-items:center;text-decoration:none;color:#fff;font-size:.76rem;padding:7px 0}.profile-dot{display:grid;place-items:center;width:20px;height:20px;border-radius:50%;background:#fff;color:#0b3440;font-weight:900;font-size:.68rem}
 .sidebar-footer{margin-top:auto;color:#91a8ad;font-size:.7rem;line-height:1.6;padding-top:25px}
 .sidebar-toggle{display:none;position:fixed;right:14px;top:14px;z-index:400;background:var(--lime);color:#062b35;border:0;border-radius:7px;padding:9px 12px;font-weight:900}
-.portfolio-main{min-height:100vh}.portfolio-main:not(.home-main){background:var(--paper);color:var(--ink)}
+.portfolio-main{min-height:100vh}.portfolio-main:not(.home-main){background:#07343f;color:#f4f8f8}
 body.portfolio-layout footer{margin-left:0;background:#041f27}
 body.portfolio-layout .container{width:min(1080px,calc(100% - 48px))}
 
@@ -314,10 +314,14 @@ body.portfolio-layout .pub-tools{border:0!important;box-shadow:none!important}
 
 /* Media and news */
 .media-list{display:grid;gap:22px}
-.media-card{display:grid;grid-template-columns:150px 1fr;gap:24px;padding:26px;border:1px solid rgba(141,184,193,.24);border-radius:18px;background:rgba(255,255,255,.04)}
+.media-card{display:grid;grid-template-columns:150px minmax(0,1fr);gap:24px;padding:26px;border:1px solid rgba(141,184,193,.24);border-radius:18px;background:#123c46;color:#d4e0e2;overflow-wrap:anywhere}
 .media-date{align-self:start;padding:16px;border-radius:14px;background:#0d4653;color:#fff;text-align:center;font-weight:800}
 .media-date span{display:block;margin-top:5px;font-size:.76rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#b7d8de}
-.media-card h2{margin:0 0 10px;font-size:1.35rem;line-height:1.35}
+.media-card h2{margin:0 0 10px;font-size:1.35rem;line-height:1.35;color:#fff}
 .media-card p{margin:0 0 14px}
-.media-source{font-size:.78rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#8db8c1}
+.media-source{font-size:.875rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#a8cdd5}
+.media-card .media-project{font-size:.875rem;color:#b7d8de}
+.media-card .button{background:#b7d8de;color:#082c36;border:2px solid transparent}
+.media-card .button:hover{background:#d4e8ed}
+.media-card .button:focus-visible{outline:3px solid #fff;outline-offset:4px}
 @media(max-width:620px){.media-card{grid-template-columns:1fr}.media-date{text-align:left}}
