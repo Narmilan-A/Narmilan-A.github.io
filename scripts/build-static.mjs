@@ -54,9 +54,9 @@ for (const filename of fs.readdirSync(root).filter(f => f.endsWith('.html'))) {
 `;
   html = html.replace(marker, '');
   html = html.replace(/(<a class="skip-link"[^>]*>[\s\S]*?<\/a>)/, '$1\n' + navigation);
-  const item = nav.find(([id]) => id === page);
+  const item = nav.find(([, , , file]) => file === filename);
   if (item) {
-    const canonical = base + (page === 'home' ? '' : item[3]);
+    const canonical = base + (filename === 'index.html' ? '' : item[3]);
     html = html.replace(/\s*<link rel="canonical"[^>]*>/g, '');
     html = html.replace('</head>', `<link rel="canonical" href="${canonical}"></head>`);
     if (descriptions[page]) html = html.replace(/<meta name="description"[^>]*>/, `<meta name="description" content="${escape(descriptions[page])}">`);
@@ -65,7 +65,7 @@ for (const filename of fs.readdirSync(root).filter(f => f.endsWith('.html'))) {
   html = html.replace(/(<(?:strong|span)[^>]*data-metric="([^"]+)"[^>]*>)[\s\S]*?(<\/(?:strong|span)>)/g,
     (match, open, key, close) => data.metrics[key] === undefined ? match : open + escape(data.metrics[key]) + close);
   if (page === 'publications') {
-    const groups = [['q1','Peer-reviewed journals — Q1'],['nonq','Peer-reviewed journals — other rankings'],['books','Book chapters'],['proceedings','Full paper proceedings'],['extended','Extended abstract proceeding'],['abstracts','Abstract proceedings']];
+    const groups = [['q1','Peer-reviewed journals — Q1'],['nonq','Other journal articles'],['books','Book chapters'],['proceedings','Full paper proceedings'],['extended','Extended abstract proceeding'],['abstracts','Abstract proceedings'],['datasets','Research datasets'],['other','Reports, theses and other research outputs']];
     const publications = groups.map(([key, label]) => {
       const items = data[key] || [];
       if (!items.length) return '';
@@ -73,7 +73,7 @@ for (const filename of fs.readdirSync(root).filter(f => f.endsWith('.html'))) {
     }).join('');
     html = html.replace(/(<div id="publication-container" class="publication-list">)[\s\S]*?(<\/div>)(?=<\/div><\/section>)/, '$1' + publications + '$2');
   }
-  if (page === 'home') {
+  if (filename === 'index.html') {
     const profile = {
       '@context': 'https://schema.org', '@type': 'ProfilePage', '@id': base + '#profile', url: base,
       name: 'Dr Narmilan Amarasingam | GeoAI Researcher',
@@ -87,9 +87,15 @@ for (const filename of fs.readdirSync(root).filter(f => f.endsWith('.html'))) {
     html = html.replace(/<script type="application\/ld\+json" id="profile-data">[\s\S]*?<\/script>/g, '');
     html = html.replace('</head>', `<script type="application/ld+json" id="profile-data">${JSON.stringify(profile)}</script></head>`);
   }
+  if (filename === 'UPDATE_GUIDE.html') {
+    html = html.replace(/\s*<link rel="canonical"[^>]*>/g, '');
+    html = html.replace(/<script type="application\/ld\+json" id="profile-data">[\s\S]*?<\/script>/g, '');
+    if (!html.includes('name="robots"')) html = html.replace('</head>', '<meta name="robots" content="noindex,follow"></head>');
+  }
   // Refresh this stylesheet after deployment even in an already-open browser.
-  html = html.replace(/href="styles\.css(?:\?[^"]*)?"/, 'href="styles.css?v=20261211"');
-  html = html.replace(/src="script\.js(?:\?[^"]*)?"/, 'src="script.js?v=20261211"');
+  html = html.replace(/href="styles\.css(?:\?[^"]*)?"/, 'href="styles.css?v=20261211-scholar"');
+  html = html.replace(/src="script\.js(?:\?[^"]*)?"/, 'src="script.js?v=20261211-scholar"');
+  html = html.replace(/src="site-data\.js(?:\?[^"]*)?"/, 'src="site-data.js?v=20261211-scholar"');
   fs.writeFileSync(target, html);
 }
 console.log('Refreshed static navigation, metadata, metrics and publication HTML.');
