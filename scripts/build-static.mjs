@@ -79,7 +79,7 @@ for (const filename of fs.readdirSync(root).filter(f => f.endsWith('.html'))) {
       name: 'Dr Narmilan Amarasingam | GeoAI Researcher',
       mainEntity: {
         '@type': 'Person', '@id': base + '#person', name: 'Narmilan Amarasingam', honorificPrefix: 'Dr',
-        url: base, image: base + 'assets/narmilan-professional.webp', jobTitle: 'Associate Research Fellow',
+        url: base, image: base + 'assets/narmilan-formal-headshot.jpg', jobTitle: 'Associate Research Fellow',
         affiliation: {'@type':'Organization', name:'University of Wollongong', url:'https://www.uow.edu.au/'},
         sameAs: ['https://orcid.org/0000-0001-7793-2680','https://scholar.google.com/citations?user=WVa3U6kAAAAJ','https://www.researchgate.net/profile/Narmilan-Amarasingam']
       }
