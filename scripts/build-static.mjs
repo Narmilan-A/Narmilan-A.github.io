@@ -16,7 +16,7 @@ const base = 'https://narmilan-a.github.io/';
 // Date shown in the footer and used as the profile's dateModified.
 const siteUpdated = { iso: '2026-12-12', text: '12 December 2026', stamp: '2026-12-12T06:10:00+11:00' };
 const assetVersion = '20261212-academic';
-const cvFile = 'assets/Narmilan_Amarasingam_CV.docx';
+const cvFile = 'assets/Narmilan_Amarasingam_CV.pdf';
 const socialImage = base + 'assets/narmilan-formal-headshot.jpg';
 
 const person = {
@@ -39,13 +39,13 @@ const profiles = [
 const saefProfile = 'https://arcsaef.com/profile/narmilan-amarasingam/';
 
 const homeTitle = 'Narmilan Amarasingam | GeoAI & Remote Sensing Researcher';
-const homeDescription = 'Dr Narmilan Amarasingam is a GeoAI and remote sensing researcher at the University of Wollongong, studying Antarctic vegetation, biosecurity and agriculture.';
+const homeDescription = 'Dr Narmilan Amarasingam is a GeoAI and remote sensing researcher at the University of Wollongong, mapping agriculture, weeds, vegetation and Antarctic ecosystems.';
 
 // Navigation order = page order. `nav` is the menu label.
 const pages = [
   { id: 'home', file: 'index.html', nav: 'Home', title: homeTitle, description: homeDescription },
   { id: 'research', file: 'research.html', nav: 'Research', title: 'Research | Dr Narmilan Amarasingam',
-    description: 'Explore Dr Narmilan Amarasingam’s research in GeoAI, UAV remote sensing, precision agriculture, biosecurity and Antarctic ecosystems.' },
+    description: 'Dr Narmilan Amarasingam’s research uses drones, satellites and GeoAI in precision agriculture, invasive-plant and landscape mapping, and Antarctic vegetation.' },
   { id: 'publications', file: 'publications.html', nav: 'Publications', title: 'Publications | Dr Narmilan Amarasingam',
     description: 'Publications by Dr Narmilan Amarasingam, including journal articles, book chapters, conference papers and research datasets on GeoAI and remote sensing.' },
   { id: 'experience', file: 'experience.html', nav: 'Experience', title: 'Experience | Dr Narmilan Amarasingam',
@@ -119,7 +119,7 @@ function personEntity() {
     givenName: 'Narmilan', familyName: 'Amarasingam',
     alternateName: ['Dr Narmilan Amarasingam', 'Amarasingam Narmilan', 'N. Amarasingam', 'A. Narmilan'],
     description: homeDescription, url: base, email: 'mailto:' + person.email,
-    image: { '@type': 'ImageObject', url: socialImage, width: 1024, height: 1024 },
+    image: { '@type': 'ImageObject', url: socialImage, width: 872, height: 872 },
     jobTitle: person.role,
     worksFor: { '@type': 'Organization', name: person.university, url: 'https://www.uow.edu.au/' },
     affiliation: [
@@ -163,8 +163,8 @@ function head(page, prefix) {
       ['property', 'og:url', canonical],
       ['property', 'og:locale', 'en_AU'],
       ['property', 'og:image', socialImage],
-      ['property', 'og:image:width', '1024'],
-      ['property', 'og:image:height', '1024'],
+      ['property', 'og:image:width', '872'],
+      ['property', 'og:image:height', '872'],
       ['property', 'og:image:alt', `${person.fullName}, ${person.university}`],
       ...(page.id === 'home' ? [['property', 'profile:first_name', 'Narmilan'], ['property', 'profile:last_name', 'Amarasingam']] : []),
       ['name', 'twitter:card', 'summary'],
