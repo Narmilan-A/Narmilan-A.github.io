@@ -104,7 +104,7 @@ for (const filename of fs.readdirSync(root).filter(f => f.endsWith('.html'))) {
     const profile = {
       '@context': 'https://schema.org', '@type': 'ProfilePage', '@id': base + '#profile', url: base,
       name: homeTitle, description: homeDescription, inLanguage: 'en-AU',
-      isPartOf: {'@id': base + '#website'}, dateModified: '2026-12-12',
+      isPartOf: {'@id': base + '#website'}, dateModified: '2026-12-12T05:45:48+11:00',
       mainEntity: {
         '@type': 'Person', '@id': personId, name: 'Narmilan Amarasingam', honorificPrefix: 'Dr',
         givenName: 'Narmilan', familyName: 'Amarasingam', alternateName: ['Dr Narmilan Amarasingam', 'Amarasingam Narmilan'],
