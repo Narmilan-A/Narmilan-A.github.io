@@ -93,6 +93,8 @@ for (const filename of fs.readdirSync(root).filter(f => f.endsWith('.html'))) {
     if (!html.includes('name="robots"')) html = html.replace('</head>', '<meta name="robots" content="noindex,follow"></head>');
   }
   // Refresh this stylesheet after deployment even in an already-open browser.
+  html = html.replace(/<link rel="icon"[^>]*>/g, '');
+  html = html.replace('</head>', '<link rel="icon" href="favicon.ico" sizes="64x64"><link rel="icon" href="favicon.svg" type="image/svg+xml"></head>');
   html = html.replace(/href="styles\.css(?:\?[^"]*)?"/, 'href="styles.css?v=20261211-portrait-center"');
   html = html.replace(/src="script\.js(?:\?[^"]*)?"/, 'src="script.js?v=20261211-scholar"');
   html = html.replace(/src="site-data\.js(?:\?[^"]*)?"/, 'src="site-data.js?v=20261211-scholar"');
