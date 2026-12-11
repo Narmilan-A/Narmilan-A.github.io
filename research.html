@@ -12,7 +12,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,600&display=swap">
-<link rel="stylesheet" href="styles.css?v=20261212-academic">
+<link rel="stylesheet" href="styles.css?v=20261212-cards">
 <link rel="icon" href="favicon.ico" sizes="64x64">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
@@ -49,110 +49,118 @@
   <section class="page-header">
     <div class="container">
       <p class="eyebrow">Research</p>
-      <h1>Mapping agriculture and the environment with drones, satellites and AI</h1>
-      <p class="lead">My research spans three settings: farms, natural and coastal landscapes, and Antarctica. In each, I combine drone and satellite imagery with field data and geospatial artificial intelligence (GeoAI) to produce maps and measurements that growers, land managers and conservation agencies can act on.</p>
+      <h1>Drones, satellites and AI for agriculture and the environment</h1>
+      <p class="lead">Three settings, one toolkit: I turn drone and satellite imagery into maps and measurements that growers, land managers and conservation agencies can act on.</p>
       <ul class="env-nav" aria-label="Research areas on this page">
         <li><a href="#agriculture"><span>01</span> Agriculture</a></li>
-        <li><a href="#landscapes"><span>02</span> Weeds and natural landscapes</a></li>
+        <li><a href="#landscapes"><span>02</span> Invasive plants and landscapes</a></li>
         <li><a href="#polar"><span>03</span> Antarctica</a></li>
       </ul>
     </div>
   </section>
 
   <section class="section" aria-label="Research areas">
-    <div class="container">
-      <article class="env" id="agriculture" aria-labelledby="agriculture-title">
-        <div class="env-head">
+    <div class="container env-list">
+      <article class="env-card" id="agriculture" aria-labelledby="agriculture-title">
+        <div class="env-banner">
           <img src="assets/gallery/sugarcane-aerial-thumb.webp" width="1200" height="800" alt="Aerial view of a sugarcane field" loading="lazy">
+          <div class="env-banner-text">
+            <p class="env-kicker"><span>01</span> Agriculture</p>
+            <h2 id="agriculture-title">Precision agriculture</h2>
+            <p>Finding crop stress, disease and pests early, so water and inputs go where they are needed.</p>
+          </div>
+        </div>
+        <div class="env-grid">
           <div>
-            <p class="eyebrow">01 · Agriculture</p>
-            <h2 id="agriculture-title">Precision agriculture and crop health</h2>
-            <p class="env-intro">Growers need to spot problems early and apply water, nutrients and crop protection only where they are needed. I develop methods that detect crop stress, disease and pest damage from aerial imagery, building on my background in agricultural engineering, irrigation modelling and smart farming.</p>
-            <h3 class="env-label">Key points</h3>
-            <ul class="env-points">
-              <li><strong>Crop health:</strong> estimating canopy chlorophyll and crop condition from spectral vegetation indices.</li>
-              <li><strong>Disease and pests:</strong> detecting sugarcane white leaf disease and mapping insect pest infestation.</li>
-              <li><strong>Water use:</strong> crop water requirement and irrigation scheduling models, and low-cost weather monitoring for smart farming.</li>
-              <li><strong>Adoption:</strong> understanding how farmers perceive and take up precision agriculture technologies.</li>
+            <h3 class="env-label">Focus</h3>
+            <ul class="env-points"><li>Crop health and chlorophyll</li><li>Disease and pest detection</li><li>Irrigation and water use</li></ul>
+          </div>
+          <div>
+            <h3 class="env-label">Tools</h3>
+            <dl class="env-tools">
+              <div><dt>Drones</dt><dd>Plant-level detail at key growth stages</dd></div>
+              <div><dt>Satellites</dt><dd>Scaling results to farms and regions</dd></div>
+              <div><dt>GeoAI</dt><dd>Detecting disease, pests and stress</dd></div>
+            </dl>
+          </div>
+          <div>
+            <h3 class="env-label">Projects</h3>
+            <ul class="env-projects">
+              <li><span class="when">2022 – now</span><span>Agro data science <small>Anubrain Technology</small></span></li>
+              <li><span class="when">2021 – 2024</span><span>PhD: UAV remote sensing and AI <small>QUT</small></span></li>
+              <li><span class="when">2016 – 2018</span><span>MSc: irrigation scheduling for rice <small>Eastern University, Sri Lanka</small></span></li>
             </ul>
           </div>
         </div>
-        <h3 class="env-label">How drones, satellites and GeoAI are used</h3>
-        <dl class="env-methods">
-          <div><dt>Drones</dt><dd>RGB and multispectral flights that capture plant-level detail across whole fields at key growth stages.</dd></div>
-          <div><dt>Satellites</dt><dd>Satellite imagery and climate records to scale drone findings to farms and regions, and to link crop condition with weather and irrigation.</dd></div>
-          <div><dt>GeoAI</dt><dd>Machine learning and deep learning models trained on labelled imagery to recognise disease, pest damage and crop stress.</dd></div>
-        </dl>
-        <h3 class="env-label">Projects and roles</h3>
-        <ul class="env-projects">
-          <li><span class="when">2022 – Present</span><span><strong>Agricultural data science</strong> — Agro Data Scientist, Anubrain Technology (contract, remote)</span></li>
-          <li><span class="when">2021 – 2024</span><span><strong>UAV-based remote sensing and artificial intelligence in precision agriculture and biosecurity</strong> — PhD research, Queensland University of Technology</span></li>
-          <li><span class="when">2016 – 2018</span><span><strong>Crop water requirement and irrigation scheduling for rice</strong> — MSc research, Eastern University, Sri Lanka</span></li>
-        </ul>
       </article>
 
-      <article class="env" id="landscapes" aria-labelledby="landscapes-title">
-        <div class="env-head">
+      <article class="env-card" id="landscapes" aria-labelledby="landscapes-title">
+        <div class="env-banner">
           <img src="assets/gallery/coastal-vegetation-survey-thumb.webp" width="1200" height="800" alt="Coastal vegetation field survey" loading="lazy">
+          <div class="env-banner-text">
+            <p class="env-kicker"><span>02</span> Environment</p>
+            <h2 id="landscapes-title">Invasive plants and landscapes</h2>
+            <p>Finding weeds across large, hard-to-search country and turning them into maps for control.</p>
+          </div>
+        </div>
+        <div class="env-grid">
           <div>
-            <p class="eyebrow">02 · Environment</p>
-            <h2 id="landscapes-title">Invasive plants and natural landscapes</h2>
-            <p class="env-intro">Invasive plants spread through grazing land, coastal dunes, wetlands, alpine areas and forests, often where searching on foot is slow, costly or unsafe. I build drone and AI workflows that find target species across large areas and turn the results into maps that weed managers can use to plan and check control.</p>
-            <h3 class="env-label">Key points</h3>
-            <ul class="env-points">
-              <li><strong>Target species:</strong> bitou bush, African lovegrass, mouse-ear hawkweed, Tropical Soda Apple, Pandanus and broad-leaved pepper.</li>
-              <li><strong>Complex settings:</strong> separating weeds from similar native vegetation in coastal, grazing and alpine country.</li>
-              <li><strong>Operational mapping:</strong> from flight planning to validated distribution maps and GIS layers for control programs.</li>
-              <li><strong>Guidance for managers:</strong> a national guide to remote weed detection and a community of practice for weed managers.</li>
-              <li><strong>Forests and fire:</strong> drone data and processing for wildfire management; the same workflows extend to forest and bushland vegetation.</li>
+            <h3 class="env-label">Focus</h3>
+            <ul class="env-points"><li>Bitou bush, lovegrass, hawkweed and more</li><li>Grazing, coastal, alpine and forest land</li><li>Maps for weed control programs</li></ul>
+          </div>
+          <div>
+            <h3 class="env-label">Tools</h3>
+            <dl class="env-tools">
+              <div><dt>Drones</dt><dd>RGB, multispectral and hyperspectral sensors</dd></div>
+              <div><dt>Satellites</dt><dd>Landscape context beyond drone range</dd></div>
+              <div><dt>GeoAI</dt><dd>Segmentation checked in the field</dd></div>
+            </dl>
+          </div>
+          <div>
+            <h3 class="env-label">Projects</h3>
+            <ul class="env-projects">
+              <li><span class="when">2026 – now</span><span>Tropical Soda Apple mapping <small>Cedar Systems</small></span></li>
+              <li><span class="when">2024 – 2026</span><span>Invasive plants from drone imagery <small>QUT</small></span></li>
+              <li><span class="when">2023 – 2025</span><span>Drones for Tropical Soda Apple control <small>Charles Sturt University</small></span></li>
+              <li><span class="when">2022 – 2024</span><span><a href="https://www.csu.edu.au/research/gulbali/remote-weed-detection/home" target="_blank" rel="noopener">Weed Manager’s Guide to Remote Detection ↗</a> <small>Charles Sturt University</small></span></li>
+              <li><span class="when">2023</span><span>Pandanus and broad-leaved pepper <small>QUT, Sunshine Coast Council</small></span></li>
             </ul>
           </div>
         </div>
-        <h3 class="env-label">How drones, satellites and GeoAI are used</h3>
-        <dl class="env-methods">
-          <div><dt>Drones</dt><dd>RGB, multispectral and hyperspectral sensors, compared to find which best separates each target species.</dd></div>
-          <div><dt>Satellites</dt><dd>High-resolution satellite imagery to put drone surveys in landscape context and extend mapping beyond what a drone can cover.</dd></div>
-          <div><dt>GeoAI</dt><dd>Supervised machine learning and deep-learning segmentation, checked against expert field verification.</dd></div>
-        </dl>
-        <h3 class="env-label">Projects</h3>
-        <ul class="env-projects">
-          <li><span class="when">2026 – Present</span><span><strong>Tropical Soda Apple mapping</strong> — Cedar Systems (independent contractor)</span></li>
-          <li><span class="when">2024 – 2026</span><span><strong>Mapping invasive plants using drone imagery</strong> — Queensland University of Technology</span></li>
-          <li><span class="when">2023 – 2025</span><span><strong>Development of drone technology to enhance Tropical Soda Apple control</strong> — Charles Sturt University, northern New South Wales</span></li>
-          <li><span class="when">2022 – 2024</span><span><a class="project-title" href="https://www.csu.edu.au/research/gulbali/remote-weed-detection/home" target="_blank" rel="noopener"><strong>Weed Manager’s Guide to Remote Detection</strong> ↗</a> — Charles Sturt University</span></li>
-          <li><span class="when">2023</span><span><strong>AI models to detect Pandanus and broad-leaved pepper</strong> — Queensland University of Technology, with Sunshine Coast Council</span></li>
-        </ul>
       </article>
 
-      <article class="env" id="polar" aria-labelledby="polar-title">
-        <div class="env-head">
+      <article class="env-card" id="polar" aria-labelledby="polar-title">
+        <div class="env-banner">
           <img src="assets/gallery/antarctica-field.webp" width="1200" height="800" alt="Antarctic field site with ice and exposed ground" loading="lazy">
-          <div>
-            <p class="eyebrow">03 · Antarctica</p>
+          <div class="env-banner-text">
+            <p class="env-kicker"><span>03</span> Antarctica</p>
             <h2 id="polar-title">Antarctic vegetation and water</h2>
-            <p class="env-intro">Antarctica’s mosses, lichens and other ground cover are small, slow-growing and highly sensitive to change. With Securing Antarctica’s Environmental Future (SAEF) at the University of Wollongong, I map these communities and study how their extent and health relate to snowmelt, water availability and terrain.</p>
-            <h3 class="env-label">Key points</h3>
-            <ul class="env-points">
-              <li><strong>Vegetation mapping:</strong> moss, lichen and mixed biological ground cover mapped in fine detail.</li>
-              <li><strong>Water and climate:</strong> linking vegetation condition to snowmelt, soil moisture and hydrology.</li>
-              <li><strong>Across scales:</strong> connecting field plots, drone surveys and satellite observations so results hold from plot to landscape.</li>
-              <li><strong>Open science:</strong> sharing labelled imagery, segmentation maps and review datasets for others to reuse.</li>
+            <p>Mapping fragile moss and lichen and how they respond to water and a changing climate.</p>
+          </div>
+        </div>
+        <div class="env-grid">
+          <div>
+            <h3 class="env-label">Focus</h3>
+            <ul class="env-points"><li>Moss and lichen mapping</li><li>Snowmelt and water availability</li><li>Linking plot, drone and satellite scales</li></ul>
+          </div>
+          <div>
+            <h3 class="env-label">Tools</h3>
+            <dl class="env-tools">
+              <div><dt>Drones</dt><dd>Fine-scale surveys of vegetation sites</dd></div>
+              <div><dt>Satellites</dt><dd>Seasonal change over larger areas</dd></div>
+              <div><dt>GeoAI</dt><dd>Multi-sensor vegetation models</dd></div>
+            </dl>
+          </div>
+          <div>
+            <h3 class="env-label">Projects</h3>
+            <ul class="env-projects">
+              <li><span class="when">Ongoing</span><span>Antarctic vegetation ecology <small>University of Wollongong</small></span></li>
+              <li><span class="when">Ongoing</span><span>Two PhD projects supervised <small>University of Wollongong</small></span></li>
+              <li><span class="when">2026</span><span>SAEF Biddable Research Funds <small>two funded projects</small></span></li>
+              <li><span class="when">2023 – 2024</span><span>Enhancing Antarctic Conservation <small>SAEF, QUT</small></span></li>
             </ul>
           </div>
         </div>
-        <h3 class="env-label">How drones, satellites and GeoAI are used</h3>
-        <dl class="env-methods">
-          <div><dt>Drones</dt><dd>RGB and multispectral surveys of vegetation sites such as Robinson Ridge in East Antarctica and Canada Glacier in the McMurdo Dry Valleys.</dd></div>
-          <div><dt>Satellites</dt><dd>Multi-temporal satellite imagery to follow vegetation, snow and water across seasons and larger areas.</dd></div>
-          <div><dt>GeoAI</dt><dd>Multi-sensor machine learning and deep learning frameworks, supported by systematic reviews of GeoAI for polar vegetation and hydrology.</dd></div>
-        </dl>
-        <h3 class="env-label">Projects</h3>
-        <ul class="env-projects">
-          <li><span class="when">Ongoing</span><span><strong>Remote Sensing for Antarctic Vegetation Ecology</strong> — University of Wollongong</span></li>
-          <li><span class="when">Ongoing</span><span><strong>PhD supervision</strong> — water availability for nonvascular plants, and visible-spectrum remote sensing of Antarctic vegetation</span></li>
-          <li><span class="when">2026</span><span><strong>SAEF Biddable Research Funds</strong> — two funded projects</span></li>
-          <li><span class="when">2023 – 2024</span><span><strong>Enhancing Antarctic Conservation with Advanced Remote Sensing and Machine Learning Techniques</strong> — SAEF, Queensland University of Technology</span></li>
-        </ul>
       </article>
     </div>
   </section>
@@ -181,6 +189,6 @@
   <div class="container footer-bottom"><p>© 2026 Narmilan Amarasingam</p><p>Last updated <time datetime="2026-12-12">12 December 2026</time></p></div>
 </footer>
 <!-- site-footer:end -->
-<script src="script.js?v=20261212-academic" defer></script>
+<script src="script.js?v=20261212-cards" defer></script>
 </body>
 </html>

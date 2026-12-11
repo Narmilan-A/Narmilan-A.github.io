@@ -15,7 +15,7 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const base = 'https://narmilan-a.github.io/';
 // Date shown in the footer and used as the profile's dateModified.
 const siteUpdated = { iso: '2026-12-12', text: '12 December 2026', stamp: '2026-12-12T06:10:00+11:00' };
-const assetVersion = '20261212-academic';
+const assetVersion = '20261212-cards';
 const cvFile = 'assets/Narmilan_Amarasingam_CV.pdf';
 const socialImage = base + 'assets/narmilan-formal-headshot.jpg';
 
