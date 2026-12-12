@@ -1,0 +1,15 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "website-preview",
+      "runtimeExecutable": "C:\\Users\\narmilan\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\node\\bin\\node.exe",
+      "runtimeArgs": [
+        "C:\\Users\\narmilan\\AppData\\Local\\Temp\\claude\\s\\410187001015\\scratchpad\\serve-site.mjs",
+        "C:\\Users\\narmilan\\Documents\\ChatGPT\\Dashboard\\website",
+        "8765"
+      ],
+      "port": 8765
+    }
+  ]
+}
