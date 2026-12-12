@@ -17,6 +17,10 @@ PUBLISH USING GITHUB PAGES
 
 UPDATES
 - Metrics and publications: site-data.js
+- After changing site-data.js or navigation, run: node scripts/build-static.mjs
+  This refreshes the committed navigation, metrics and publication HTML so they
+  are readable without JavaScript. Navigation and page metadata are maintained
+  in scripts/build-static.mjs. Commit the refreshed HTML with your source edits.
 - Page text: relevant .html file
 - Theme and layout: styles.css
 - Photos: assets/gallery

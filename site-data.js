@@ -1,16 +1,21 @@
 window.SITE_DATA = {
   "metrics": {
-    "journal_papers": "34",
-    "citations": "994",
+    "journal_papers": "36",
+    "citations": "1054",
     "h_index": "15",
     "i10_index": "22",
     "q1": "16",
-    "non_q1": "18",
+    "non_q1": "20",
     "book_chapters": "2",
-    "full_proceedings": "15",
+    "full_proceedings": "16",
     "extended_abstracts": "1",
     "abstracts": "4",
-    "last_updated": "16 October 2026"
+    "last_updated": "11 December 2026",
+    "citations_since_2021": "1036",
+    "h_index_since_2021": "15",
+    "i10_index_since_2021": "22",
+    "datasets": "4",
+    "other_outputs": "5"
   },
   "q1": [
     [
@@ -73,7 +78,7 @@ window.SITE_DATA = {
       "2024",
       "Bitou bush detection and mapping using UAV-based multispectral and hyperspectral imagery and artificial intelligence",
       "Amarasingam, N., Kelly, J. E., Sandino, J., Hamilton, M., Gonzalez, F., Dehaan, R. L., Zheng, L., & Cherry, H.",
-      "Remote Sensing Applications: Society and Environment, 101151.",
+      "Remote Sensing Applications: Society and Environment, 34, 101151.",
       "https://doi.org/10.1016/j.rsase.2024.101151"
     ],
     [
@@ -101,14 +106,14 @@ window.SITE_DATA = {
       "2022",
       "Detection of White Leaf Disease in Sugarcane Crops Using UAV-Derived RGB Imagery with Existing Deep Learning Models",
       "Amarasingam, N., Gonzalez, F., Salgadoe, A. S. A., Sandino, J., & Powell, K.",
-      "Remote Sensing, 14(23).",
+      "Remote Sensing, 14(23), 6137.",
       "https://doi.org/10.3390/rs14236137"
     ],
     [
       "2022",
       "Detection of White Leaf Disease in Sugarcane Using Machine Learning Techniques over UAV Multispectral Images",
       "Amarasingam, N., Gonzalez, F., Salgadoe, A. S. A., & Powell, K.",
-      "Drones, 6(9).",
+      "Drones, 6(9), 230.",
       "https://doi.org/10.3390/drones6090230"
     ],
     [
@@ -127,6 +132,13 @@ window.SITE_DATA = {
     ]
   ],
   "nonq": [
+    [
+      "2026",
+      "Development of bread spreads using Terminalia catappa L. seed kernels of two varieties",
+      "Halaldeen, F., Natasha, J., Somawathie, K., Marikkar, N., Musthafa, M. M., & Amarasingam, N.",
+      "Food Science and Technology International. Advance online publication. Article 10820132261509247.",
+      "https://doi.org/10.1177/10820132261509247"
+    ],
     [
       "2022",
       "Farmers' Perception on Precision Farming Technologies: A Novel Approach",
@@ -212,6 +224,13 @@ window.SITE_DATA = {
       "Agricultural Science Digest."
     ],
     [
+      "2020",
+      "Farmers’ Intention to Use Precision Agriculture Technologies: A TAM Approach",
+      "Narmilan, A., Kariapper, R. K. A. R., & Nawaz, S. S.",
+      "Solid State Technology, 63(6), 14238–14248.",
+      "https://mail.solidstatetechnology.us/index.php/JSST/article/view/6636"
+    ],
+    [
       "2017",
       "E-Agricultural Concepts for Improving Productivity: A Review",
       "Amarasingam, N.",
@@ -251,6 +270,13 @@ window.SITE_DATA = {
     ]
   ],
   "proceedings": [
+    [
+      "2026",
+      "Operational GeoAI framework for high-resolution mapping of invasive plant species using multi-sensor drone imagery",
+      "Vanegas Alvarez, F., Amarasingam, N., Gutierrez Castillo, V., Boiteau, S., Uthayasooriyan, A., Keerthinathan, P., Hele, M., Warfield, A., Boyce, T., & Trotter, P.",
+      "24th Australasian Weeds Conference (AWC 2026), Christchurch, pp. 265–269. CABI abstract record.",
+      "https://www.cabidigitallibrary.org/doi/full/10.5555/20260593337"
+    ],
     [
       "2024",
       "Opportunities and limitations of new remote sensing and AI technologies for weed detection and mapping – guidelines and a new community of practice",
@@ -389,6 +415,73 @@ window.SITE_DATA = {
       "Present Status of Milk Production with Special Reference to Environmental Factors and Management Practices",
       "Santhirakumar, S., & Amarasingam, N.",
       "8th South Eastern University International Arts Research Symposium."
+    ]
+  ],
+  "datasets": [
+    [
+      "2028",
+      "Multi-sensor GeoAI dataset for cross-scale Antarctic vegetation mapping at Canada Glacier (ASPA 131), McMurdo Dry Valleys, Antarctica (2018–2025)",
+      "Amarasingam, N., Newman, C., Koerich, G., Blackman, E., Doshi, A., Gillman, L., Walshaw, C. V., Nielsen, E. B., Pletzer, T., Barthelemy, J., Robinson, S., & Bollard, B.",
+      "Australian Antarctic Data Centre. Dataset metadata record; repository publication year is 2028.",
+      "https://doi.org/10.26179/z92b-a204"
+    ],
+    [
+      "2028",
+      "Robinson Ridge Manual and Semi-Automated Vegetation Labels with UAV Orthomosaics",
+      "Amarasingam, N., Sandino, J., Doshi, A., Randall, K., King, D., Barthelemy, J., Bollard, B., Robinson, S., & Gonzalez, F.",
+      "Australian Antarctic Data Centre. Dataset metadata record; repository publication year is 2028.",
+      "https://doi.org/10.26179/qm16-zy63"
+    ],
+    [
+      "2026",
+      "GeoAI Systematic Review Dataset: Remote Sensing, Vegetation and Hydrology Studies in Polar Regions (2005–2025)",
+      "Amarasingam, N., Vomero, M., Platel, A., Newman, C., Robinson, S., & Bollard, B.",
+      "Australian Antarctic Data Centre. Research dataset.",
+      "https://doi.org/10.26179/w4cn-xy95"
+    ],
+    [
+      "2025",
+      "Robinson Ridge Lichen Segmentation Maps Using UAV imagery and Machine Learning",
+      "Amarasingam, N., Sandino, J., Doshi, A., Randall, K., King, D., Blackman, E., Barthelemy, J., Bollard, B., Robinson, S., & Gonzalez, F.",
+      "Australian Antarctic Data Centre. Research dataset.",
+      "https://doi.org/10.26179/xahj-dq75"
+    ]
+  ],
+  "other": [
+    [
+      "2024",
+      "UAV-Based Remote Sensing and Artificial Intelligence in Precision Agriculture and Biosecurity",
+      "Amarasingam, N.",
+      "PhD thesis, Queensland University of Technology.",
+      "https://eprints.qut.edu.au/254594/"
+    ],
+    [
+      "2024",
+      "The weed managers guide to remote detection",
+      "Amarasingam, N.",
+      "Project report: Identification and Mapping of Bitou Bush Using Artificial Intelligence Techniques Applied to UAV-Acquired Multispectral and Hyperspectral Imagery. Queensland University of Technology, June 2024.",
+      "https://cdn.csu.edu.au/__data/assets/pdf_file/0005/4336187/Bitou-Bush-detection-MS-and-HS-imagery-report.pdf"
+    ],
+    [
+      "2021",
+      "The economic impact of Covid-19 on the micro, small and medium enterprise (MSME) sector in Batticaloa district, Sri Lanka",
+      "Santhirakumar, S., Narmilan, A., & Puvanitha, N.",
+      "COVID-19: Labour Issues and Responses. Annual Research Journal 2020, Ministry of Labour, pp. 27–41.",
+      "https://dspace.lib.seu.ac.lk/items/b89a6cb5-0605-48e5-8a42-0c2d6f66df9a/full"
+    ],
+    [
+      "2015",
+      "Spatial variation of some cation concentrations, texture and organic matter content of the bottom sediments in Batticaloa lagoon",
+      "Narmilan, A.",
+      "BSc research thesis, Faculty of Agriculture, Eastern University, Sri Lanka.",
+      "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WVa3U6kAAAAJ&citation_for_view=WVa3U6kAAAAJ:Zph67rFs4hoC"
+    ],
+    [
+      "2015",
+      "Web Based Agro Meteorological Indicator for Agrarian Service Centre",
+      "Narmilan, A.",
+      "BIT research project, University of Colombo.",
+      "https://www.researchgate.net/publication/308632215_WEB_BASED_AGRO_METEOROLOGICAL_INDICATOR_FOR_AGRARIAN_SERVICES_CENTRE"
     ]
   ]
 };
